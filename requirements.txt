@@ -1,0 +1,7 @@
+# Dependencias para ejecutar Proyecto.ipynb
+# Probado con: pandas 3.0, matplotlib 3.11, seaborn 0.13, openpyxl 3.1
+pandas
+matplotlib
+seaborn>=0.13   # el notebook usa sns.barplot(palette=..., hue=...)
+openpyxl        # necesario para pd.read_excel('data/23-24.xlsx')
+notebook        # para abrir y ejecutar el .ipynb (aporta IPython/display)
